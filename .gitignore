@@ -1,0 +1,9 @@
+/ali-tun
+/dist/
+/ali-tun-*.json
+/v6bench-*.json
+*.log
+__pycache__/
+/v6bench.py
+/lab.sh
+/README.python.md
